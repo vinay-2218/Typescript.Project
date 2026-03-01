@@ -1,0 +1,23 @@
+/* Navbar container */
+.navbar {
+  background-color: #222;
+  padding: 15px;
+}
+
+/* Link list */
+.links div {
+  text-align: center;
+}
+
+/* Navbar links */
+.links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 18px;
+}
+
+/* Hover effect */
+.links a:hover {
+  color: #00c3ff;
+}

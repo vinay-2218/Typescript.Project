@@ -1,0 +1,19 @@
+.footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Footer links */
+.footer a {
+  color: #00c3ff;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+/* Hover effect */
+.footer a:hover {
+  text-decoration: underline;
+}
